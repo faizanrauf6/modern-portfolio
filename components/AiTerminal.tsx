@@ -27,7 +27,7 @@ const SUGGESTIONS = [
   'Summarize his most impressive project.',
   'Does he have backend and AI experience?',
   'What did he build at PureLogics?',
-  'Tell me about his AWS and Docker experience.',
+  'Tell me about his AWS, Azure, and Docker experience.',
   'What are his strongest technical skills?',
   'How do I get in touch with him?',
 ];

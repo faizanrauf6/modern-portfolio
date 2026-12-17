@@ -16,9 +16,9 @@ export default function SkillsBentoPage() {
 
   const frontendSkills = getSkills('Frontend & Frameworks');
   const databaseSkills = getSkills('Databases');
-  const architectureSkills = getSkills('Solution Architect');
+  const architectureSkills = getSkills('Solution Architecture');
   const backendSkills = [...getSkills('Backend & APIs'), ...getSkills('Integrations & Protocols')];
-  const aiSkills = getSkills('AI & Data');
+  const aiSkills = getSkills('AI / ML / LLM Engineering');
   const toolsSkills = getSkills('Cloud & DevOps');
 
   return (
@@ -60,7 +60,7 @@ export default function SkillsBentoPage() {
         {/* Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-[minmax(280px,auto)] gap-6">
           
-          {/* 1. Solution Architect (Spans 2 cols) */}
+          {/* 1. Solution Architecture (Spans 2 cols) */}
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -76,7 +76,7 @@ export default function SkillsBentoPage() {
                 <div className="p-2.5 bg-primary text-bg rounded-xl shadow-sm">
                   <Code2 className="w-5 h-5" />
                 </div>
-                <h3 className="text-xl font-bold text-primary">Solution Architect</h3>
+                <h3 className="text-xl font-bold text-primary">Solution Architecture</h3>
               </div>
               
               <p className="text-sm text-zinc-500 mb-8 max-w-md leading-relaxed">
@@ -163,7 +163,7 @@ export default function SkillsBentoPage() {
             </div>
           </motion.div>
 
-          {/* 4. AI & Data (Spans 1 col) */}
+          {/* 4. AI / ML / LLM Engineering (Spans 1 col) */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -177,7 +177,7 @@ export default function SkillsBentoPage() {
                 <div className="p-2 bg-white rounded-xl shadow-sm border border-emerald-100">
                   <Cpu className="w-4 h-4 text-emerald-600" />
                 </div>
-                <h3 className="text-lg font-bold text-emerald-950">AI & Data</h3>
+                <h3 className="text-lg font-bold text-emerald-950">AI / ML / LLM Engineering</h3>
               </div>
 
               <div className="flex-1 flex flex-col justify-center gap-3">
