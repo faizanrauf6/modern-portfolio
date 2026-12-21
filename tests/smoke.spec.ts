@@ -32,11 +32,14 @@ for (const { path, heading } of ROUTES) {
 
 test('final CV identity reaches metadata, the profile dashboard, and the downloadable CV', async ({ page, request }) => {
   await page.goto('/');
-  await expect(page).toHaveTitle(/Senior Software and AI\/ML Engineer.*Solution Architecture.*Cloud Systems/);
+  await expect(page).toHaveTitle(/Senior Software & AI\/ML Engineer.*Forward Deployed Engineer.*Enterprise AI & Cloud Solutions/);
   const person = await page.locator('script[type="application/ld+json"]').first().textContent();
-  expect(JSON.parse(person!).jobTitle).toBe('Senior Software and AI/ML Engineer | Solution Architecture | Cloud Systems');
+  expect(JSON.parse(person!).jobTitle).toBe('Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions');
   await expect(page.locator('pre')).toContainText('Senior Software and AI/ML Engineer');
+  await expect(page.locator('pre')).toContainText('FDE');
   await expect(page.locator('#about')).toContainText('AWS and Azure');
+  await expect(page.locator('#about')).toContainText('predictive analytics');
+  await expect(page.locator('#about')).toContainText('intelligent document processing');
   await expect(page.locator('#credentials')).toContainText('AWS Certified Cloud Practitioner (CLF-C02)');
   await expect(page.locator('#credentials')).not.toContainText('exam in progress');
   await expect(page.locator('#credentials')).toContainText('Professional');
@@ -48,7 +51,7 @@ test('final CV identity reaches metadata, the profile dashboard, and the downloa
   const pdf = await request.get(cvPath);
   expect(pdf.status()).toBe(200);
   expect((await pdf.body()).subarray(0, 5).toString()).toBe('%PDF-');
-  for (const oldPath of ['/M_Faizan_Rauf_SSE_AI_Cloud_Engineer_CV.pdf', '/M_Faizan_Rauf_SSE_AI_ML_Cloud_Engineer_CV.pdf', '/Muhammad_Faizan_Rauf_Solution_Architect_CV.pdf', '/M_Faizan_Rauf_Senior_Full_Stack_AI_ML_DevOps_CV.pdf']) {
+  for (const oldPath of ['/M_Faizan_Rauf_SSE_AI_ML_FDE_CV.pdf', '/M_Faizan_Rauf_SSE_AI_Cloud_Engineer_CV.pdf', '/M_Faizan_Rauf_SSE_AI_ML_Cloud_Engineer_CV.pdf', '/Muhammad_Faizan_Rauf_Solution_Architect_CV.pdf', '/M_Faizan_Rauf_Senior_Full_Stack_AI_ML_DevOps_CV.pdf']) {
     const redirect = await request.get(oldPath, { maxRedirects: 0 });
     expect(redirect.status()).toBe(308);
     expect(redirect.headers().location).toBe(cvPath);
@@ -57,15 +60,20 @@ test('final CV identity reaches metadata, the profile dashboard, and the downloa
 
 test('final CV project sequence and integration skills are displayed', async ({ page }) => {
   await page.goto('/project');
-  await expect(page.locator('main h3').filter({ hasText: /HelloCustom|NurseBrain|WebShield AI|SpeakShift|Save Energy Systems|Mahir Company|MSQuare Market|MAWA/ })).toHaveText([
-    'HelloCustom', 'NurseBrain', 'WebShield AI', 'SpeakShift',
+  await expect(page.locator('main h3').filter({ hasText: /PureLogics AI Chatbot|HelloCustom|NurseBrain|WebShield AI|SpeakShift|Save Energy Systems|Mahir Company|MSQuare Market|MAWA/ })).toHaveText([
+    'PureLogics AI Chatbot', 'HelloCustom', 'NurseBrain', 'WebShield AI', 'SpeakShift',
     'Save Energy Systems (SES DLC)', 'Mahir Company', 'MSQuare Market', 'MAWA',
   ]);
+  await page.getByRole('heading', { name: 'PureLogics AI Chatbot', level: 3 }).click();
+  await expect(page.getByRole('heading', { name: 'PureLogics AI Chatbot', level: 2 })).toBeVisible();
+  await expect(page.getByText('Document upload and indexing to make organizational content searchable.', { exact: true })).toBeVisible();
+  await expect(page.getByText('Semantic search to retrieve relevant documents for each query.', { exact: true })).toBeVisible();
+  await expect(page.getByText('Conversational question answering with context-grounded responses from relevant documents.', { exact: true })).toBeVisible();
   await page.goto('/skills');
   await expect(page.getByText('Generative AI', { exact: true })).toBeVisible();
   await expect(page.getByText('Multi-Tenant Architecture', { exact: true })).toBeVisible();
   await expect(page.getByText('FHIR / EHR / EMR (Epic, Cerner)', { exact: true })).toBeVisible();
-  for (const skill of ['.NET', 'PHP', 'Meta Llama', 'Machine Learning', 'Microsoft Azure', 'Azure OpenAI', 'Azure Functions', 'Azure Kubernetes Service (AKS)', 'Azure Service Bus', 'Azure Cosmos DB', 'Infrastructure as Code (IaC)', 'WhatsApp Cloud API']) {
+  for (const skill of ['.NET', 'PHP', 'AngularJS', 'Java', 'Laravel', 'Microsoft SQL Server', 'Predictive Analytics', 'Intelligent Document Processing', 'LLM Integrations', 'Document Indexing', 'Semantic Search', 'Meta Llama', 'Machine Learning', 'Microsoft Azure', 'Azure OpenAI', 'Azure Functions', 'Azure Kubernetes Service (AKS)', 'Azure Service Bus', 'Azure Cosmos DB', 'Infrastructure as Code (IaC)', 'WhatsApp Cloud API']) {
     await expect(page.getByText(skill, { exact: true })).toBeVisible();
   }
   await expect(page.getByText('JWT Authentication', { exact: true })).toBeVisible();

@@ -1,6 +1,6 @@
 # Muhammad Faizan Rauf – Senior Software and AI/ML Engineer Portfolio
 
-Professional portfolio for a **Senior Software and AI/ML Engineer | Solution Architecture | Cloud Systems**, with **7+ years of experience** covering distributed systems, machine learning, enterprise RAG, multi-agent automation, and AWS and Azure delivery across FinTech, healthcare, e-commerce, and IoT.
+Professional portfolio for a **Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions**, with **7+ years of experience** covering distributed systems, predictive analytics, intelligent document processing, enterprise RAG, multi-agent automation, and AWS and Azure delivery across FinTech, healthcare, e-commerce, and IoT.
 
 Minimal, responsive portfolio built with **Next.js 15**, **Tailwind CSS 4**, and **Motion**.
 
@@ -74,7 +74,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 Edit `data/portfolio.json` to update the profile, skills, experience, projects, metrics, recommendations, and default theme. Blog content lives in `app/blog/` and `components/blog/posts/`; the downloadable résumé lives in `public/`.
 
-The current résumé is `public/Muhammad_Faizan_Rauf_CV.pdf`. Previous résumé URLs redirect to this updated document.
+The current résumé is `public/Muhammad_Faizan_Rauf_CV.pdf`, updated from `M_Faizan_Rauf_SSE_AI_ML_FDE_CV.pdf`. Previous résumé URLs redirect to this updated document. The project list features the PureLogics AI Chatbot, with document upload, indexing, semantic search, and context-grounded question answering.
 
 ## ☁️ Deploy to Vercel
 

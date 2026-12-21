@@ -24,18 +24,18 @@ export default function PortfolioPage() {
     {
       href: '/skills',
       title: 'Technical Stack',
-      desc: 'Solution architect expertise, enterprise RAG, multi-agent systems, AWS infrastructure, and full-stack engineering.',
+      desc: 'End-to-end AI/ML, predictive analytics, document intelligence, multi-agent systems, and AWS and Azure delivery.',
       icon: Cpu,
       color: 'text-emerald-500 bg-emerald-500/5 border-emerald-500/10',
-      badge: 'Next.js · NestJS · Python'
+      badge: 'AI/ML · Node.js · Python'
     },
     {
       href: '/project',
       title: 'Major Project',
-      desc: 'Multi-tenant integrations, blockchain wallets, healthcare data architecture, AI communication, and cloud-connected IoT.',
+      desc: 'Enterprise RAG chatbots, document intelligence, marketplace integrations, healthcare data, and cloud-connected IoT.',
       icon: FolderGit2,
       color: 'text-purple-500 bg-purple-500/5 border-purple-500/10',
-      badge: 'MSQuare · HelloCustom · SpeakShift'
+      badge: 'AI Chatbot · HelloCustom · SpeakShift'
     },
     {
       href: '/playground',

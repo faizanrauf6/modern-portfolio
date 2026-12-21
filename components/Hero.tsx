@@ -42,7 +42,7 @@ export default function Hero() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-highlight"></span>
             </span>
             <span className="text-[10px] md:text-xs font-mono tracking-widest uppercase text-zinc-500">
-              {profile.focus.join(' · ')}
+              {profile.title.split(' | ').slice(1).join(' · ')}
             </span>
           </motion.div>
 

@@ -3,17 +3,18 @@
     "name": "Muhammad Faizan Rauf",
     "displayName": "Faizan",
     "lastName": "Rauf",
-    "title": "Senior Software and AI/ML Engineer | Solution Architecture | Cloud Systems",
-    "tagline": "Building distributed systems, AI-powered automation, and cloud infrastructure",
+    "title": "Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions",
+    "tagline": "Building end-to-end AI/ML solutions, enterprise RAG, and cloud systems",
     "coreStack": [
-      "Next.js",
       "React.js",
-      "NestJS",
+      "Node.js",
       "Python",
+      "Java",
       ".NET",
       "PHP",
-      "LLMs",
+      "AI/ML",
       "Enterprise RAG",
+      "LLMs",
       "AI Agents & MCP",
       "AWS",
       "Azure",
@@ -23,12 +24,16 @@
     "stack": [
       "Next.js",
       "React.js",
+      "AngularJS",
+      "Node.js",
       "NestJS",
       "TypeScript",
       "Python",
+      "Java",
       "C#",
       ".NET",
       "PHP",
+      "Laravel",
       "LLMs",
       "Anthropic API",
       "Meta Llama",
@@ -36,10 +41,13 @@
       "MCP",
       "AI Agents",
       "Machine Learning",
+      "Predictive Analytics",
+      "Intelligent Document Processing",
       "AWS",
       "Azure",
       "Docker",
       "CI/CD",
+      "Microsoft SQL Server",
       "PostgreSQL",
       "MongoDB",
       "Redis"
@@ -52,7 +60,7 @@
     "npm": "",
     "resumeUrl": "/Muhammad_Faizan_Rauf_CV.pdf",
     "location": "Lahore, Pakistan",
-    "summary": "Senior Software and AI/ML Engineer with 7+ years of experience designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. Translates business requirements into solution architecture, covering API-first design, event-driven microservices, and multi-tenant integrations. Builds AI workflows with the Anthropic API, enterprise RAG, Model Context Protocol (MCP), and multi-agent orchestration. Delivered production systems including marketplace integrations across 5+ partner APIs, read-only FHIR access to Epic and Cerner, and real-time cloud-to-device HVAC communication. Builds frontends with Next.js and React.js and backends with NestJS, Python, .NET, C# and PHP; deploys on AWS and Azure with Docker and CI/CD, and mentors engineers through code reviews.",
+    "summary": "Senior Software and AI/ML Engineer with 7+ years of experience designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. Translates business requirements into solution architecture, covering API-first design, event-driven microservices, and multi-tenant integrations. Designs and develops end-to-end AI/ML solutions, including machine learning models, predictive analytics, generative AI applications, LLM integrations, enterprise RAG pipelines, intelligent document processing, AI agents, Model Context Protocol (MCP), and multi-agent orchestration. Delivered production systems including marketplace integrations across 5+ partner APIs, read-only FHIR access to Epic and Cerner, and real-time cloud-to-device HVAC communication. Builds frontends with Next.js, React.js, and AngularJS and backends with Node.js, Python, C#, .NET, Java and PHP; deploys on AWS and Azure with Docker and CI/CD, and mentors engineers through code reviews.",
     "yearsOfExp": "7+",
     "stats": [
       {
@@ -109,9 +117,19 @@
       }
     ],
     "focus": [
+      "FDE",
+      "Enterprise AI",
+      "Cloud Solutions",
       "Solution Architecture",
-      "AI/ML",
-      "Cloud Systems"
+      "Full-Stack Development",
+      "Distributed Systems & Microservices",
+      "Machine Learning & Predictive Analytics",
+      "Generative AI & LLMs",
+      "Enterprise RAG & Document Intelligence",
+      "AI Agents, MCP & Multi-Agent Systems",
+      "DevOps & CI/CD",
+      "API & Systems Integration",
+      "IoT & Real-Time Communication"
     ],
     "industries": "FinTech, healthcare, e-commerce, and IoT"
   },
@@ -144,6 +162,7 @@
       "items": [
         "Next.js",
         "React.js",
+        "AngularJS",
         "TypeScript",
         "JavaScript",
         "Tailwind CSS",
@@ -160,10 +179,12 @@
         "FastAPI",
         "Django",
         "Flask",
-        "PHP",
         "C#",
         ".NET",
         "ASP.NET",
+        "Java",
+        "PHP",
+        "Laravel",
         "WebSockets",
         "Socket.IO",
         "Pub/Sub Messaging"
@@ -174,6 +195,7 @@
       "items": [
         "Generative AI",
         "Large Language Models (LLMs)",
+        "LLM Integrations",
         "Anthropic API",
         "Meta Llama",
         "Model Context Protocol (MCP)",
@@ -183,10 +205,14 @@
         "Context Window Optimization",
         "Vector Databases",
         "Machine Learning",
+        "Predictive Analytics",
         "scikit-learn",
         "NumPy",
         "Pandas",
-        "Data Engineering"
+        "Data Engineering",
+        "Intelligent Document Processing",
+        "Document Indexing",
+        "Semantic Search"
       ]
     },
     {
@@ -215,6 +241,7 @@
     {
       "category": "Databases",
       "items": [
+        "Microsoft SQL Server",
         "PostgreSQL",
         "MongoDB",
         "Azure Cosmos DB",
@@ -290,6 +317,28 @@
     }
   ],
   "projects": [
+    {
+      "title": "PureLogics AI Chatbot",
+      "category": "Enterprise RAG & Document Intelligence",
+      "impact": "Document-grounded answers",
+      "tags": [
+        "Enterprise RAG",
+        "Document Intelligence",
+        "Semantic Search",
+        "Document Indexing",
+        "Conversational AI"
+      ],
+      "description": "Developed a RAG-powered chatbot for PureLogics internal teams and clients to resolve queries and access organizational knowledge through document-grounded answers.",
+      "longDescription": "Developed a RAG-powered chatbot for PureLogics internal teams and clients to resolve queries and access organizational knowledge. Enabled document upload, indexing, semantic search, and conversational question answering with context-grounded responses from relevant documents.",
+      "features": [
+        "RAG-powered chatbot for internal teams and clients to query organizational knowledge.",
+        "Document upload and indexing to make organizational content searchable.",
+        "Semantic search to retrieve relevant documents for each query.",
+        "Conversational question answering with context-grounded responses from relevant documents."
+      ],
+      "link": "",
+      "linkType": "website"
+    },
     {
       "title": "HelloCustom",
       "category": "E-Commerce Integration Platform",

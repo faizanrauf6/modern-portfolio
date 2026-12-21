@@ -20,6 +20,8 @@ const FIRST = profile.displayName;
 const TERMINAL_HOST = profile.name.trim().split(/\s+/).map((part) => part[0]).join('').toLowerCase();
 
 const SUGGESTIONS = [
+  'Tell me about the PureLogics AI Chatbot and its document search.',
+  `What is ${FIRST}'s focus as a forward deployed engineer?`,
   `What is ${FIRST}'s approach as a solution architect?`,
   'What distributed systems and cloud platforms has he designed?',
   'Tell me about his enterprise RAG and multi-agent experience.',

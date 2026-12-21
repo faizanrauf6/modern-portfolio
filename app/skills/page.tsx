@@ -116,7 +116,7 @@ export default function SkillsBentoPage() {
               </div>
 
               <p className="text-sm text-zinc-400 mb-8 leading-relaxed">
-                Building web interfaces with Next.js, React, TypeScript, and modern UI libraries.
+                Building web interfaces with Next.js, React, AngularJS, TypeScript, and modern UI libraries.
               </p>
 
               <div className="mt-auto flex flex-wrap gap-2">

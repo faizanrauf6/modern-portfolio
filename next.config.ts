@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
   transpilePackages: ['motion'],
   async redirects() {
     return [
+      { source: '/M_Faizan_Rauf_SSE_AI_ML_FDE_CV.pdf', destination: '/Muhammad_Faizan_Rauf_CV.pdf', permanent: true },
       { source: '/M_Faizan_Rauf_SSE_AI_ML_Cloud_Engineer_CV.pdf', destination: '/Muhammad_Faizan_Rauf_CV.pdf', permanent: true },
       { source: '/M_Faizan_Rauf_SSE_AI_Cloud_Engineer_CV.pdf', destination: '/Muhammad_Faizan_Rauf_CV.pdf', permanent: true },
       { source: '/blog/serving-python-ml-models-with-nestjs', destination: '/blog/serving-python-ai-models-with-nestjs', permanent: true },
