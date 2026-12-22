@@ -282,7 +282,7 @@
       "period": "Jan 2023 – Present",
       "location": "Lahore, Pakistan",
       "description": [
-        "Design event-driven microservices with Next.js, Node.js (NestJS), and C#/.NET; build ASP.NET Core APIs using Entity Framework Core and Microsoft SQL Server.",
+        "Design event-driven microservices with Next.js, Node.js (NestJS), Python (FastAPI), and C#/.NET; build ASP.NET Core APIs using Entity Framework Core and Microsoft SQL Server.",
         "Build AI orchestration workflows using the Anthropic API, RAG pipelines, and MCP-connected agents for cross-platform automation, backed by Python data-processing and machine learning pipelines (NumPy, Pandas).",
         "Connect cloud applications to commercial HVAC equipment using Socket.IO and Modbus for real-time device communication.",
         "Configure AWS, Azure, and Docker environments, troubleshoot releases, and optimize application performance; mentor engineers through code reviews, technical guidance, and architecture discussions."
@@ -295,7 +295,7 @@
       "location": "Lahore, Pakistan",
       "description": [
         "Led consumer platform and admin console development using Node.js, C#/.NET, ASP.NET Core, Entity Framework Core, Microsoft SQL Server and MongoDB.",
-        "Built Python data-preparation workflows and API integrations supporting AI/ML features and operational automation.",
+        "Built Python-based data preparation and API integrations supporting AI/ML features and operational automation.",
         "Optimized Docker environments and AWS and Azure deployment pipelines with infrastructure teams to enable continuous releases for web and API services."
       ]
     },
@@ -305,8 +305,8 @@
       "period": "Sep 2020 – Feb 2022",
       "location": "Lahore, Pakistan",
       "description": [
-        "Designed Python data-processing and visualization scripts for analytical software.",
-        "Automated data ingestion and repetitive data-handling workflows, reducing manual processing effort."
+        "Developed Python backend services and REST APIs using FastAPI and Django, alongside data processing and visualization with NumPy and Pandas.",
+        "Automated data ingestion, transformation, and analytical workflows, reducing manual processing effort."
       ]
     },
     {
@@ -344,7 +344,7 @@
         "Document Indexing",
         "Conversational AI"
       ],
-      "description": "Developed a Next.js chatbot with Python and FastAPI services for PureLogics teams and clients to query organizational knowledge with document-grounded answers.",
+      "description": "Built a Next.js and Python/FastAPI RAG chatbot for PureLogics internal teams and clients to access organizational knowledge.",
       "longDescription": "Developed a RAG-powered chatbot using Next.js, Python, and FastAPI for PureLogics internal teams and clients to resolve queries and access organizational knowledge. Enabled document upload, indexing, semantic search, and conversational question answering with context-grounded responses from relevant documents.",
       "features": [
         "Next.js chatbot backed by Python and FastAPI services for internal teams and clients to query organizational knowledge.",
@@ -422,10 +422,10 @@
         "Redis",
         "GitHub Actions"
       ],
-      "description": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall.",
-      "longDescription": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall; these figures describe an offline evaluation rather than production accuracy. Implemented GitHub Actions CI covering tests, builds, PostgreSQL/Redis integration, and Docker isolation checks.",
+      "description": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable phishing-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall.",
+      "longDescription": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable phishing-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall; these figures describe an offline evaluation rather than production accuracy. Implemented GitHub Actions CI covering tests, builds, PostgreSQL/Redis integration, and Docker isolation checks.",
       "features": [
-        "Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis.",
+        "Next.js/NestJS application with Python and FastAPI services for machine learning and explainable phishing-risk analysis.",
         "Offline temporal evaluation: 36,910 URLs, 96.84% precision, 72.87% F1, and 58.41% recall.",
         "GitHub Actions CI for tests, builds, PostgreSQL/Redis integration, and Docker isolation checks."
       ],
@@ -437,6 +437,7 @@
       "category": "AI-Powered Video Communication Platform",
       "impact": "Live multilingual communication",
       "tags": [
+        "Node.js",
         "Python",
         "FastAPI",
         "AI Transcription",
@@ -445,11 +446,11 @@
         "WebSockets",
         "Group Chat"
       ],
-      "description": "Built Python and FastAPI services for real-time video communication with AI transcription, live captions, multilingual translation, and WebSocket-based group chat.",
-      "longDescription": "Designed real-time video communication workflows using Python and FastAPI services to bring together AI-powered transcription, live captions, and multilingual translation. Built data routing and WebSocket-based group chat to coordinate communication across connected clients.",
+      "description": "Built Node.js and Python/FastAPI services for real-time video communication with AI transcription, live captions, multilingual translation, and WebSocket-based group chat.",
+      "longDescription": "Designed real-time video communication workflows with AI transcription, live captions, and multilingual translation. Built Node.js and Python/FastAPI services for data routing and WebSocket-based group chat across connected clients.",
       "features": [
         "Python and FastAPI services supporting real-time video workflows, AI transcription, live captions, and multilingual translation.",
-        "Data routing across connected clients.",
+        "Built Node.js and Python/FastAPI services for data routing and WebSocket-based group chat.",
         "WebSocket-based group chat coordinating communication within the platform."
       ],
       "link": "https://speakshift.ai/",
@@ -496,14 +497,15 @@
         "Express.js",
         "MongoDB",
         "AWS",
-        "Docker"
+        "Docker",
+        "Python"
       ],
-      "description": "Architected the consumer website, admin panel, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB.",
-      "longDescription": "Architected the consumer website, administrative console, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB. Automated data preparation and API integrations supporting AI/ML workflows. Optimized Docker environments and AWS deployment pipelines for continuous web and API releases.",
+      "description": "Architected the consumer website, admin panel, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB, with Python data preparation for AI/ML workflows.",
+      "longDescription": "Architected the consumer website, administrative console, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB. Automated Python data preparation and API integration for AI/ML workflows; optimized Docker and AWS deployment pipelines.",
       "features": [
         "Consumer website and administrative console architecture backed by Node.js and ASP.NET Core APIs.",
         "Entity Framework Core, Microsoft SQL Server, and MongoDB for application data management.",
-        "Automated data preparation and API integration for AI/ML workflows.",
+        "Automated Python data preparation and API integration for AI/ML workflows.",
         "Optimized Docker environments and AWS deployment pipelines for continuous releases."
       ],
       "link": "https://mahircompany.com/",
@@ -561,32 +563,26 @@
       "linkType": "website"
     },
     {
-      "title": "AI Agent Workflows at PureLogics",
-      "category": "AI / Developer Tooling",
-      "impact": "Multi-Agent Delivery",
+      "title": "AI Agent",
+      "category": "AI-Powered Automation",
+      "impact": "Intelligent automation",
       "tags": [
         "Next.js",
         "Python",
-        "Claude API",
-        "MCP",
-        "Claude Code",
         "AI Agents",
-        "RAG"
+        "Intelligent Automation"
       ],
-      "description": "Co-built Next.js and Python LLM features and multi-agent delivery workflows with the Anthropic Claude API, MCP, and RAG.",
-      "longDescription": "Co-built Anthropic Claude API and Model Context Protocol (MCP) integrations in Next.js and Python products to support LLM-powered features backed by RAG. Collaborated on Claude Code subagent workflows that split complex features across specialized research, implementation, and review agents, with coordinated handoffs for day-to-day engineering delivery.",
+      "description": "Developed an AI agent application using Next.js and Python for intelligent automation workflows.",
+      "longDescription": "Developed an AI agent application using Next.js and Python for intelligent automation workflows.",
       "features": [
-        "Anthropic Claude API and MCP tooling integrated into Next.js and Python applications.",
-        "RAG pipeline powering LLM-driven features on real product data",
-        "Claude Code subagent orchestration: specialized agents collaborate and hand off research, implementation, and review",
-        "Rolled the workflow out to the engineering team as part of day-to-day delivery"
+        "Developed an AI agent application using Next.js and Python for intelligent automation workflows."
       ],
       "link": "",
       "linkType": "website"
     },
     {
       "title": "LinkedIn Job Agent",
-      "category": "Personal Project / AI Automation",
+      "category": "AI-Assisted Job Discovery",
       "impact": "Reviewed job applications",
       "tags": [
         "Next.js",
@@ -595,10 +591,10 @@
         "CV Matching",
         "Automation"
       ],
-      "description": "Next.js and Python automation for job discovery, CV matching, reviewed applications, and persistent application tracking.",
-      "longDescription": "Built a Next.js and Python application for job discovery, CV matching, reviewed applications, and persistent tracking. Combined Next.js with Python automation to support job-search and application workflows.",
+      "description": "Developed a Next.js and Python application to support AI-assisted job discovery workflows.",
+      "longDescription": "Developed a Next.js and Python application to support AI-assisted job discovery workflows, including CV matching, reviewed applications, and persistent application tracking.",
       "features": [
-        "Next.js and Python workflows for job discovery and CV matching.",
+        "Next.js and Python workflows for AI-assisted job discovery and CV matching.",
         "Reviewed applications with persistent tracking.",
         "GitHub Actions CI pipelines for tests, builds, and browser checks."
       ],
@@ -649,7 +645,7 @@
       },
       {
         "name": "webshield-ai-fraud-detection",
-        "description": "Explainable website risk analysis with Next.js, NestJS, Python, FastAPI, PostgreSQL, and Redis.",
+        "description": "Explainable phishing-risk analysis with Next.js, NestJS, Python, FastAPI, PostgreSQL, and Redis.",
         "url": "https://github.com/faizanrauf6/webshield-ai-fraud-detection",
         "language": "TypeScript",
         "stars": 0,
@@ -658,7 +654,7 @@
       },
       {
         "name": "linkedin-job-agent",
-        "description": "Job discovery, CV matching, reviewed applications, and persistent tracking with Next.js and Python.",
+        "description": "AI-assisted job discovery, CV matching, reviewed applications, and persistent tracking with Next.js and Python.",
         "url": "https://github.com/faizanrauf6/linkedin-job-agent",
         "language": "Python",
         "stars": 0,
