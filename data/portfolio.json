@@ -11,7 +11,7 @@
       "Python",
       "Java",
       ".NET",
-      "PHP",
+      "ASP.NET Core",
       "AI/ML",
       "Enterprise RAG",
       "LLMs",
@@ -32,6 +32,8 @@
       "Java",
       "C#",
       ".NET",
+      "ASP.NET Core",
+      "Entity Framework Core",
       "PHP",
       "Laravel",
       "LLMs",
@@ -60,7 +62,7 @@
     "npm": "",
     "resumeUrl": "/Muhammad_Faizan_Rauf_CV.pdf",
     "location": "Lahore, Pakistan",
-    "summary": "Senior Software and AI/ML Engineer with 7+ years of experience designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. Translates business requirements into solution architecture, covering API-first design, event-driven microservices, and multi-tenant integrations. Designs and develops end-to-end AI/ML solutions, including machine learning models, predictive analytics, generative AI applications, LLM integrations, enterprise RAG pipelines, intelligent document processing, AI agents, Model Context Protocol (MCP), and multi-agent orchestration. Delivered production systems including marketplace integrations across 5+ partner APIs, read-only FHIR access to Epic and Cerner, and real-time cloud-to-device HVAC communication. Builds frontends with Next.js, React.js, and AngularJS and backends with Node.js, Python, C#, .NET, Java and PHP; deploys on AWS and Azure with Docker and CI/CD, and mentors engineers through code reviews.",
+    "summary": "Senior Software and AI/ML Engineer with 7+ years of experience designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. Translates business requirements into solution architecture, covering API-first design, event-driven microservices, and multi-tenant integrations. Designs and develops end-to-end AI/ML solutions, including machine learning models, predictive analytics, generative AI applications, LLM integrations, enterprise RAG pipelines, intelligent document processing, AI agents, Model Context Protocol (MCP), and multi-agent orchestration. Delivered production systems including marketplace integrations across 5+ partner APIs, read-only FHIR access to Epic and Cerner, and real-time cloud-to-device HVAC communication. Builds frontends with Next.js, React.js, and AngularJS and backends with Node.js, Python, C#, .NET, ASP.NET Core, Java and PHP; deploys on AWS and Azure with Docker and CI/CD, and mentors engineers through code reviews.",
     "yearsOfExp": "7+",
     "stats": [
       {
@@ -122,6 +124,7 @@
       "Cloud Solutions",
       "Solution Architecture",
       "Full-Stack Development",
+      ".NET & Enterprise Backend Development",
       "Distributed Systems & Microservices",
       "Machine Learning & Predictive Analytics",
       "Generative AI & LLMs",
@@ -182,6 +185,8 @@
         "C#",
         ".NET",
         "ASP.NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
         "Java",
         "PHP",
         "Laravel",
@@ -269,7 +274,7 @@
       "period": "Jan 2023 – Present",
       "location": "Lahore, Pakistan",
       "description": [
-        "Design solution architecture and event-driven microservices with Next.js, NestJS, and TypeScript, with clear service boundaries and data ownership.",
+        "Design event-driven microservices with Next.js, Node.js (NestJS), and C#/.NET; build ASP.NET Core APIs using Entity Framework Core and Microsoft SQL Server.",
         "Build AI orchestration workflows using the Anthropic API, RAG pipelines, and MCP-connected agents for cross-platform automation, backed by Python data-processing and machine learning pipelines (NumPy, Pandas).",
         "Connect cloud applications to commercial HVAC equipment using Socket.IO and Modbus for real-time device communication.",
         "Configure AWS, Azure, and Docker environments, troubleshoot releases, and optimize application performance; mentor engineers through code reviews, technical guidance, and architecture discussions."
@@ -281,8 +286,8 @@
       "period": "Feb 2022 – Jan 2023",
       "location": "Lahore, Pakistan",
       "description": [
-        "Led architecture and development of the consumer web platform, admin console, and scalable MongoDB-backed APIs in collaboration with product and design teams.",
-        "Built data-preparation workflows and API integrations supporting AI/ML features and operational automation.",
+        "Led consumer platform and admin console development using Node.js, C#/.NET, ASP.NET Core, Entity Framework Core, Microsoft SQL Server and MongoDB.",
+        "Built Python data-preparation workflows and API integrations supporting AI/ML features and operational automation.",
         "Optimized Docker environments and AWS and Azure deployment pipelines with infrastructure teams to enable continuous releases for web and API services."
       ]
     },
@@ -302,17 +307,17 @@
       "period": "May 2019 – Feb 2020",
       "location": "Islamabad, Pakistan",
       "description": [
-        "Developed web services and MongoDB-backed data layers for client applications.",
-        "Implemented unit tests, resolved defects, and improved application performance."
+        "Developed enterprise web applications and RESTful APIs using C#, .NET, ASP.NET Core, and Entity Framework Core.",
+        "Built responsive frontend applications using React.js and integrated backend services with Microsoft SQL Server and MySQL databases."
       ]
     },
     {
       "company": "Creativeminds",
-      "role": "Mobile Application & Systems Engineer",
+      "role": ".NET Full Stack Developer",
       "period": "Feb 2019 – May 2019",
       "location": "Islamabad, Pakistan",
       "description": [
-        "Built Java and Kotlin mobile applications with modular client components and MongoDB-backed backend integrations."
+        "Developed full-stack web applications using C#, .NET, ASP.NET Core, React.js, and JavaScript, with Entity Framework Core, Microsoft SQL Server, and MySQL for data persistence."
       ]
     }
   ],
@@ -344,6 +349,10 @@
       "category": "E-Commerce Integration Platform",
       "impact": "5 partner APIs + Shopify",
       "tags": [
+        "C#",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "Microsoft SQL Server",
         "Multi-Tenant Architecture",
         "Event-Driven Workflows",
         "Etsy",
@@ -353,12 +362,12 @@
         "ICP",
         "Shopify"
       ],
-      "description": "Designed multi-tenant, event-driven workflows for product personalization and order fulfillment across marketplace services.",
-      "longDescription": "Designed multi-tenant, event-driven integration workflows for product personalization and order fulfillment across marketplace services. Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify. Implemented transaction handling and retry mechanisms for automated order-processing workflows.",
+      "description": "Built multi-tenant, event-driven marketplace integrations with C#, ASP.NET Core, Entity Framework Core, and Microsoft SQL Server for product personalization and order fulfillment.",
+      "longDescription": "Designed multi-tenant, event-driven integration workflows for product personalization and order fulfillment across marketplace services. Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify. Developed C# and ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows.",
       "features": [
         "Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify.",
         "Designed multi-tenant workflows for product personalization and automated order fulfillment.",
-        "Implemented transaction handling and retry mechanisms for automated order processing."
+        "Developed C# and ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows."
       ],
       "link": "https://hellocustom.io/",
       "linkType": "website"
@@ -454,17 +463,22 @@
       "impact": "Platform architecture & APIs",
       "tags": [
         "React.js",
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "Microsoft SQL Server",
         "Node.js",
         "Express.js",
         "MongoDB",
         "AWS",
         "Docker"
       ],
-      "description": "Architected the consumer web platform, admin panel, and scalable MongoDB-backed APIs, streamlining data flows across product layers.",
-      "longDescription": "Architected the consumer web platform, administrative console, and scalable MongoDB-backed APIs, coordinating data flows across product layers. Automated data preparation and API integrations supporting AI/ML workflows. Optimized Docker environments and AWS deployment pipelines for continuous web and API releases.",
+      "description": "Architected the consumer website, admin panel, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB.",
+      "longDescription": "Architected the consumer website, administrative console, and APIs using Node.js, ASP.NET Core, Entity Framework Core, Microsoft SQL Server, and MongoDB. Automated data preparation and API integrations supporting AI/ML workflows. Optimized Docker environments and AWS deployment pipelines for continuous web and API releases.",
       "features": [
-        "Consumer web platform and administrative console architecture.",
-        "Scalable MongoDB-backed APIs and coordinated data flows across product layers.",
+        "Consumer website and administrative console architecture backed by Node.js and ASP.NET Core APIs.",
+        "Entity Framework Core, Microsoft SQL Server, and MongoDB for application data management.",
         "Automated data preparation and API integration for AI/ML workflows.",
         "Optimized Docker environments and AWS deployment pipelines for continuous releases."
       ],
@@ -498,16 +512,21 @@
       "category": "Real-Time Workforce Management",
       "impact": "Workforce communication",
       "tags": [
+        ".NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "Microsoft SQL Server",
         "Task Management",
         "Audio/Video Calling",
         "Chat",
         "Multilingual Communication"
       ],
-      "description": "Designed task-management workflows with multilingual interfaces, audio/video calling, and persistent chat for distributed teams.",
-      "longDescription": "Designed task-management workflows with multilingual interfaces for distributed teams. Integrated audio/video calling and persistent chat within the application.",
+      "description": "Built multilingual task-management workflows with audio/video calling, persistent chat, and .NET and ASP.NET Core backend services using Entity Framework Core and Microsoft SQL Server.",
+      "longDescription": "Designed task-management workflows with multilingual interfaces for distributed teams. Integrated audio/video calling and persistent chat within the application. Developed .NET and ASP.NET Core backend services with Entity Framework Core and Microsoft SQL Server for workforce and task data management.",
       "features": [
         "Task-management workflows with multilingual interfaces for distributed teams.",
-        "Integrated audio/video calling and persistent chat within the application."
+        "Integrated audio/video calling and persistent chat within the application.",
+        "Developed .NET and ASP.NET Core backend services with Entity Framework Core and Microsoft SQL Server for workforce and task data management."
       ],
       "link": "https://mawaapp.com/",
       "linkType": "website"

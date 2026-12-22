@@ -20,6 +20,7 @@ const FIRST = profile.displayName;
 const TERMINAL_HOST = profile.name.trim().split(/\s+/).map((part) => part[0]).join('').toLowerCase();
 
 const SUGGESTIONS = [
+  'Tell me about his ASP.NET Core and Entity Framework Core experience.',
   'Tell me about the PureLogics AI Chatbot and its document search.',
   `What is ${FIRST}'s focus as a forward deployed engineer?`,
   `What is ${FIRST}'s approach as a solution architect?`,

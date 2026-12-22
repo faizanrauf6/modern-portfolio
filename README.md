@@ -1,6 +1,6 @@
 # Muhammad Faizan Rauf – Senior Software and AI/ML Engineer Portfolio
 
-Professional portfolio for a **Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions**, with **7+ years of experience** covering distributed systems, predictive analytics, intelligent document processing, enterprise RAG, multi-agent automation, and AWS and Azure delivery across FinTech, healthcare, e-commerce, and IoT.
+Professional portfolio for a **Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions**, with **7+ years of experience** covering C#/.NET, ASP.NET Core, Entity Framework Core, distributed systems, predictive analytics, intelligent document processing, enterprise RAG, multi-agent automation, and AWS and Azure delivery across FinTech, healthcare, e-commerce, and IoT.
 
 Minimal, responsive portfolio built with **Next.js 15**, **Tailwind CSS 4**, and **Motion**.
 
