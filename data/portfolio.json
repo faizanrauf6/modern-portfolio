@@ -335,16 +335,19 @@
       "category": "Enterprise RAG & Document Intelligence",
       "impact": "Document-grounded answers",
       "tags": [
+        "Next.js",
+        "Python",
+        "FastAPI",
         "Enterprise RAG",
         "Document Intelligence",
         "Semantic Search",
         "Document Indexing",
         "Conversational AI"
       ],
-      "description": "Developed a RAG-powered chatbot for PureLogics internal teams and clients to resolve queries and access organizational knowledge through document-grounded answers.",
-      "longDescription": "Developed a RAG-powered chatbot for PureLogics internal teams and clients to resolve queries and access organizational knowledge. Enabled document upload, indexing, semantic search, and conversational question answering with context-grounded responses from relevant documents.",
+      "description": "Developed a Next.js chatbot with Python and FastAPI services for PureLogics teams and clients to query organizational knowledge with document-grounded answers.",
+      "longDescription": "Developed a RAG-powered chatbot using Next.js, Python, and FastAPI for PureLogics internal teams and clients to resolve queries and access organizational knowledge. Enabled document upload, indexing, semantic search, and conversational question answering with context-grounded responses from relevant documents.",
       "features": [
-        "RAG-powered chatbot for internal teams and clients to query organizational knowledge.",
+        "Next.js chatbot backed by Python and FastAPI services for internal teams and clients to query organizational knowledge.",
         "Document upload and indexing to make organizational content searchable.",
         "Semantic search to retrieve relevant documents for each query.",
         "Conversational question answering with context-grounded responses from relevant documents."
@@ -357,6 +360,10 @@
       "category": "E-Commerce Integration Platform",
       "impact": "5 partner APIs + Shopify",
       "tags": [
+        "Node.js",
+        "Python",
+        "FastAPI",
+        ".NET",
         "C#",
         "ASP.NET Core",
         "Entity Framework Core",
@@ -370,12 +377,13 @@
         "ICP",
         "Shopify"
       ],
-      "description": "Built multi-tenant, event-driven marketplace integrations with C#, ASP.NET Core, Entity Framework Core, and Microsoft SQL Server for product personalization and order fulfillment.",
-      "longDescription": "Designed multi-tenant, event-driven integration workflows for product personalization and order fulfillment across marketplace services. Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify. Developed C# and ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows.",
+      "description": "Built multi-tenant, event-driven marketplace integrations with Node.js, Python, FastAPI, and C#/.NET (ASP.NET Core) for product personalization and order fulfillment.",
+      "longDescription": "Designed multi-tenant, event-driven marketplace integrations using Node.js, Python, FastAPI, and C#/.NET with ASP.NET Core. Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify for product personalization and order fulfillment. Developed ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows.",
       "features": [
         "Integrated five partner APIs (Etsy, Amazon, Printify, Printful, ICP) plus Shopify.",
         "Designed multi-tenant workflows for product personalization and automated order fulfillment.",
-        "Developed C# and ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows."
+        "Developed C# and ASP.NET Core integration services using Entity Framework Core and Microsoft SQL Server for marketplace and order-processing workflows.",
+        "Node.js, Python, and FastAPI services alongside C#/.NET integrations for marketplace and order-processing workflows."
       ],
       "link": "https://hellocustom.io/",
       "linkType": "website"
@@ -385,15 +393,16 @@
       "category": "Healthcare Data Integration Architecture",
       "impact": "2 EHR integrations",
       "tags": [
+        "Node.js",
         "FHIR",
         "Epic",
         "Cerner",
         "Real-Time Integration"
       ],
-      "description": "Designed read-only FHIR integrations with Epic and Cerner for real-time patient data access, reducing manual entry.",
-      "longDescription": "Designed a read-only healthcare data integration architecture using FHIR to connect Epic and Cerner. Enabled real-time access to patient data across two EHR systems while reducing manual data entry.",
+      "description": "Built Node.js read-only FHIR integrations with Epic and Cerner for real-time patient data access, reducing manual entry.",
+      "longDescription": "Designed a Node.js healthcare data integration architecture using read-only FHIR access to connect Epic and Cerner. Enabled real-time access to patient data across two EHR systems while reducing manual data entry.",
       "features": [
-        "Read-only FHIR architecture connecting two EHR systems: Epic and Cerner.",
+        "Node.js services providing read-only FHIR access across two EHR systems: Epic and Cerner.",
         "Real-time patient data access to reduce manual entry."
       ],
       "link": "",
@@ -404,6 +413,7 @@
       "category": "ML-Based Phishing Detection",
       "impact": "72.87% offline F1",
       "tags": [
+        "FastAPI",
         "Next.js",
         "NestJS",
         "Python",
@@ -412,10 +422,10 @@
         "Redis",
         "GitHub Actions"
       ],
-      "description": "Built a Next.js/NestJS application with a Python machine learning engine and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall.",
-      "longDescription": "Built a Next.js/NestJS application with a Python machine learning engine and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall; these figures describe an offline evaluation rather than production accuracy. Implemented GitHub Actions CI covering tests, builds, PostgreSQL/Redis integration, and Docker isolation checks.",
+      "description": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall.",
+      "longDescription": "Built a Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis. Offline temporal evaluation on 36,910 URLs reported 96.84% precision, 72.87% F1, and 58.41% recall; these figures describe an offline evaluation rather than production accuracy. Implemented GitHub Actions CI covering tests, builds, PostgreSQL/Redis integration, and Docker isolation checks.",
       "features": [
-        "Next.js/NestJS application with a Python machine learning engine and explainable website-risk analysis.",
+        "Next.js/NestJS application with Python and FastAPI services for machine learning and explainable website-risk analysis.",
         "Offline temporal evaluation: 36,910 URLs, 96.84% precision, 72.87% F1, and 58.41% recall.",
         "GitHub Actions CI for tests, builds, PostgreSQL/Redis integration, and Docker isolation checks."
       ],
@@ -427,16 +437,18 @@
       "category": "AI-Powered Video Communication Platform",
       "impact": "Live multilingual communication",
       "tags": [
+        "Python",
+        "FastAPI",
         "AI Transcription",
         "Multilingual Translation",
         "Live Captions",
         "WebSockets",
         "Group Chat"
       ],
-      "description": "Designed real-time video communication workflows with AI transcription, live captions, multilingual translation, and WebSocket-based group chat.",
-      "longDescription": "Designed real-time video communication workflows bringing together AI-powered transcription, live captions, and multilingual translation. Built data routing and WebSocket-based group chat to coordinate communication across connected clients.",
+      "description": "Built Python and FastAPI services for real-time video communication with AI transcription, live captions, multilingual translation, and WebSocket-based group chat.",
+      "longDescription": "Designed real-time video communication workflows using Python and FastAPI services to bring together AI-powered transcription, live captions, and multilingual translation. Built data routing and WebSocket-based group chat to coordinate communication across connected clients.",
       "features": [
-        "Real-time video workflows with AI transcription, live captions, and multilingual translation.",
+        "Python and FastAPI services supporting real-time video workflows, AI transcription, live captions, and multilingual translation.",
         "Data routing across connected clients.",
         "WebSocket-based group chat coordinating communication within the platform."
       ],
@@ -448,6 +460,9 @@
       "category": "Cloud-Connected IoT Platform",
       "impact": "Cloud-connected HVAC",
       "tags": [
+        "Node.js",
+        "Python",
+        "FastAPI",
         "AWS EC2",
         "MySQL",
         "JWT",
@@ -455,12 +470,13 @@
         "Modbus",
         "Serial-Port Communication"
       ],
-      "description": "Built AWS EC2-hosted IoT services connecting commercial HVAC equipment to cloud workflows through Modbus and serial-port communication.",
-      "longDescription": "Built cloud-connected IoT application services hosted on AWS EC2, using MySQL for persistence, JWT for authentication, and Apache for hosting. Integrated Modbus and serial-port communication to connect commercial HVAC equipment with cloud application workflows.",
+      "description": "Built Node.js and Python/FastAPI IoT services on AWS EC2 for real-time cloud-to-device HVAC communication over Modbus and serial ports.",
+      "longDescription": "Built cloud-connected IoT services with Node.js, Python, and FastAPI, hosted on AWS EC2. Used Python for real-time HVAC communication, MySQL for persistence, JWT for authentication, and Apache for hosting. Integrated Modbus and serial-port communication to connect commercial HVAC equipment with cloud application workflows.",
       "features": [
-        "AWS EC2-hosted application services for cloud-connected HVAC equipment.",
+        "Node.js and Python/FastAPI application services hosted on AWS EC2 for cloud-connected HVAC equipment.",
         "MySQL persistence, JWT authentication, and Apache hosting.",
-        "Modbus and serial-port communication connecting equipment with cloud application workflows."
+        "Modbus and serial-port communication connecting equipment with cloud application workflows.",
+        "Python services supporting real-time communication between cloud applications and HVAC equipment."
       ],
       "link": "https://saveenergysystems.com",
       "linkType": "website"
@@ -498,6 +514,8 @@
       "category": "Blockchain Marketplace",
       "impact": "Wallet services & RBAC",
       "tags": [
+        "Node.js",
+        "Python",
         "Next.js",
         "RBAC",
         "Redis",
@@ -505,11 +523,11 @@
         "DynamoDB",
         "Wallet Services"
       ],
-      "description": "Designed on-chain and off-chain wallet-service workflows for crypto-asset acquisition and management across connected platforms.",
-      "longDescription": "Designed on-chain and off-chain wallet-service workflows for crypto-asset acquisition and management across connected platforms. Built a Next.js admin portal with role-based access control for requests, transactions, platforms, and users. Configured Docker Compose, Redis, and local DynamoDB initialization with automated table creation and seed-data loading.",
+      "description": "Built Node.js and Python wallet-service workflows for on-chain and off-chain crypto-asset management, with Next.js administration and role-based access control.",
+      "longDescription": "Designed Node.js and Python wallet-service workflows for on-chain and off-chain crypto-asset acquisition and management across connected platforms. Built a Next.js admin portal with role-based access control for requests, transactions, platforms, and users. Configured Docker Compose, Redis, and local DynamoDB initialization with automated table creation and seed-data loading.",
       "features": [
         "Next.js admin portal with role-based access control for requests, transactions, platforms, and users.",
-        "On-chain and off-chain wallet-service workflows for crypto-asset acquisition and management.",
+        "Node.js and Python services supporting on-chain and off-chain wallet workflows for crypto-asset acquisition and management.",
         "Docker Compose, Redis, and local DynamoDB initialization with automated table creation and seed-data loading."
       ],
       "link": "https://msq.market/",
@@ -520,6 +538,8 @@
       "category": "Real-Time Workforce Management",
       "impact": "Workforce communication",
       "tags": [
+        "Python",
+        "FastAPI",
         ".NET",
         "ASP.NET Core",
         "Entity Framework Core",
@@ -529,12 +549,13 @@
         "Chat",
         "Multilingual Communication"
       ],
-      "description": "Built multilingual task-management workflows with audio/video calling, persistent chat, and .NET and ASP.NET Core backend services using Entity Framework Core and Microsoft SQL Server.",
-      "longDescription": "Designed task-management workflows with multilingual interfaces for distributed teams. Integrated audio/video calling and persistent chat within the application. Developed .NET and ASP.NET Core backend services with Entity Framework Core and Microsoft SQL Server for workforce and task data management.",
+      "description": "Built multilingual workforce and task-management workflows with Python/FastAPI and .NET/ASP.NET Core backend services, plus audio/video calling and persistent chat.",
+      "longDescription": "Designed task-management workflows with multilingual interfaces for distributed teams using Python, FastAPI, .NET, and ASP.NET Core backend services. Integrated audio/video calling and persistent chat within the application. Used Entity Framework Core and Microsoft SQL Server in the .NET services for workforce and task data management.",
       "features": [
         "Task-management workflows with multilingual interfaces for distributed teams.",
         "Integrated audio/video calling and persistent chat within the application.",
-        "Developed .NET and ASP.NET Core backend services with Entity Framework Core and Microsoft SQL Server for workforce and task data management."
+        "Developed .NET and ASP.NET Core backend services with Entity Framework Core and Microsoft SQL Server for workforce and task data management.",
+        "Python and FastAPI services alongside .NET backend services for workforce and task-management workflows."
       ],
       "link": "https://mawaapp.com/",
       "linkType": "website"
@@ -544,17 +565,18 @@
       "category": "AI / Developer Tooling",
       "impact": "Multi-Agent Delivery",
       "tags": [
+        "Next.js",
+        "Python",
         "Claude API",
         "MCP",
         "Claude Code",
         "AI Agents",
-        "RAG",
-        "Node.js"
+        "RAG"
       ],
-      "description": "Co-built production LLM features and multi-agent delivery workflows with the Anthropic Claude API, MCP, and RAG.",
-      "longDescription": "Co-built Anthropic Claude API and Model Context Protocol (MCP) integrations in Node.js/React products to support LLM-powered features backed by RAG. Collaborated on Claude Code subagent workflows that split complex features across specialized research, implementation, and review agents, with coordinated handoffs for day-to-day engineering delivery.",
+      "description": "Co-built Next.js and Python LLM features and multi-agent delivery workflows with the Anthropic Claude API, MCP, and RAG.",
+      "longDescription": "Co-built Anthropic Claude API and Model Context Protocol (MCP) integrations in Next.js and Python products to support LLM-powered features backed by RAG. Collaborated on Claude Code subagent workflows that split complex features across specialized research, implementation, and review agents, with coordinated handoffs for day-to-day engineering delivery.",
       "features": [
-        "Anthropic Claude API + MCP tooling integrated into production Node.js/React apps",
+        "Anthropic Claude API and MCP tooling integrated into Next.js and Python applications.",
         "RAG pipeline powering LLM-driven features on real product data",
         "Claude Code subagent orchestration: specialized agents collaborate and hand off research, implementation, and review",
         "Rolled the workflow out to the engineering team as part of day-to-day delivery"
@@ -567,15 +589,16 @@
       "category": "Personal Project / AI Automation",
       "impact": "Reviewed job applications",
       "tags": [
+        "Next.js",
         "Python",
         "Job Discovery",
         "CV Matching",
         "Automation"
       ],
-      "description": "Python-based local automation for job discovery, CV matching, reviewed applications, and persistent tracking.",
-      "longDescription": "Python-based local automation for job discovery, CV matching, reviewed applications, and persistent tracking.",
+      "description": "Next.js and Python automation for job discovery, CV matching, reviewed applications, and persistent application tracking.",
+      "longDescription": "Built a Next.js and Python application for job discovery, CV matching, reviewed applications, and persistent tracking. Combined Next.js with Python automation to support job-search and application workflows.",
       "features": [
-        "Local job discovery and CV matching workflows.",
+        "Next.js and Python workflows for job discovery and CV matching.",
         "Reviewed applications with persistent tracking.",
         "GitHub Actions CI pipelines for tests, builds, and browser checks."
       ],
@@ -626,7 +649,7 @@
       },
       {
         "name": "webshield-ai-fraud-detection",
-        "description": "Explainable website risk analysis with Next.js, NestJS, PostgreSQL, Redis, and Python machine learning.",
+        "description": "Explainable website risk analysis with Next.js, NestJS, Python, FastAPI, PostgreSQL, and Redis.",
         "url": "https://github.com/faizanrauf6/webshield-ai-fraud-detection",
         "language": "TypeScript",
         "stars": 0,
@@ -635,7 +658,7 @@
       },
       {
         "name": "linkedin-job-agent",
-        "description": "Local job discovery, CV matching, reviewed applications, and persistent tracking with Python.",
+        "description": "Job discovery, CV matching, reviewed applications, and persistent tracking with Next.js and Python.",
         "url": "https://github.com/faizanrauf6/linkedin-job-agent",
         "language": "Python",
         "stars": 0,
