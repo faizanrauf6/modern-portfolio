@@ -24,7 +24,7 @@ export default function PortfolioPage() {
     {
       href: '/skills',
       title: 'Technical Stack',
-      desc: 'Full-stack .NET and Node.js engineering, enterprise AI/ML, document intelligence, and AWS and Azure delivery.',
+      desc: 'Full-stack .NET and Node.js engineering, enterprise AI/ML, document intelligence, Stripe integrations, and AWS and Azure delivery.',
       icon: Cpu,
       color: 'text-emerald-500 bg-emerald-500/5 border-emerald-500/10',
       badge: '.NET · Node.js · Python'

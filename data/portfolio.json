@@ -46,9 +46,12 @@
       "Predictive Analytics",
       "Intelligent Document Processing",
       "AWS",
+      "AWS Lambda",
       "Azure",
       "Docker",
       "CI/CD",
+      "Stripe API",
+      "Payment Gateway Integration",
       "Microsoft SQL Server",
       "PostgreSQL",
       "MongoDB",
@@ -122,6 +125,7 @@
       "FDE",
       "Enterprise AI",
       "Cloud Solutions",
+      "Serverless Computing (AWS Lambda)",
       "Solution Architecture",
       "Full-Stack Development",
       ".NET & Enterprise Backend Development",
@@ -132,6 +136,7 @@
       "AI Agents, MCP & Multi-Agent Systems",
       "DevOps & CI/CD",
       "API & Systems Integration",
+      "Payment Gateway Integration (Stripe)",
       "IoT & Real-Time Communication"
     ],
     "industries": "FinTech, healthcare, e-commerce, and IoT"
@@ -224,6 +229,7 @@
       "category": "Cloud & DevOps",
       "items": [
         "Amazon Web Services (AWS)",
+        "AWS Lambda",
         "Microsoft Azure",
         "Azure OpenAI",
         "Azure Functions",
@@ -261,6 +267,8 @@
       "items": [
         "FHIR / EHR / EMR (Epic, Cerner)",
         "Marketplace APIs (Amazon, Etsy, Shopify, Printify, Printful)",
+        "Stripe API",
+        "Payment Gateway Integration",
         "WhatsApp Cloud API",
         "Modbus",
         "JWT Authentication"

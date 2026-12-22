@@ -6,6 +6,8 @@ Minimal, responsive portfolio built with **Next.js 15**, **Tailwind CSS 4**, and
 
 Profile content is managed through **JSON**, with an optional **OpenAI-powered terminal**.
 
+The stack also includes **AWS Lambda**, **Stripe API**, and **payment gateway integration**.
+
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Motion](https://img.shields.io/badge/Motion-12-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://motion.dev/)
